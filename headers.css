@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+.Header {
+  height: 60px;
+  background-color: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.Logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f3a847;
+}
+.address {
+  color: azure;
+  display: flex;
+  flex-direction: column;
+}
+.search {
+  display: flex;
+  flex: 1;
+  height: 40px;
+}
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+}
+.search-button {
+  background: #febd69;
+  border: none;
+  width: 60px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 0 4px 4px 0;
+}
+.menu {
+  float: right;
+}
+.menu a {
+  color: blue;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.form-wrap {
+  max-width: 550px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px 50px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.demo-form input,
+.demo-form select{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+
+.inline {
+  padding-left: 5px;
+}
+
+.inline label {
+  display: inline-block;
+  margin-right: 15px;
+  font-weight: normal;
+}
+
+.form-group input[type="range"] {
+  width: 100%;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+footer{
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  align-items: center;
+  padding: 15px 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  position: sticky;
+  bottom: 0;
+}
+
+.footer-left,
+.footer-right,
+.footer-social,
+.footer-center{
+  display: flex;
+  color: #ccc;
+  gap: 20px;
+}
+
+.footer-center a{
+  color: #ccc;
+  text-decoration: none;
+}
+
